@@ -1,4 +1,4 @@
-# 📖 Multi-Threaded Dictionary Server
+# Multi-Threaded Dictionary Server
 
 > A distributed client-server application built from scratch using raw TCP sockets and Python's threading module. Supports concurrent clients, persistent storage, prefix search, live server statistics, and two client types (CLI + GUI).
 
