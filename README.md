@@ -302,7 +302,7 @@ CLIENT                                    SERVER
 ## Project Structure
 
 ```
-dictionary-server/
+ 
 │
 ├── server.py            ← Multi-threaded TCP server
 │                           - DictionaryStore class (thread-safe, persistent)
@@ -346,7 +346,7 @@ python --version
 Clone the repository and start the server:
 
 ```bash
-git clone https://github.com/Nick3353/dictionary-server.git
+git clone https://github.com/Nick3353/Multi-Threaded-Dictionary-Server.git
 python server.py
 ```
 
