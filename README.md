@@ -346,8 +346,7 @@ python --version
 Clone the repository and start the server:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dictionary-server.git
-cd dictionary-server
+git clone https://github.com/Nick3353/dictionary-server.git
 python server.py
 ```
 
